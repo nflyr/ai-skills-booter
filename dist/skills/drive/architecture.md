@@ -1,5 +1,7 @@
 # Architecture principles
 
+**WARNING** - This document is a incomplete DRAF.
+
 You MUST follow the architecture principles for development of software described below. They present a subset of well-known design patterns, like DDD and EBC, with concrete opinionated variations.
 
 ## Purpose

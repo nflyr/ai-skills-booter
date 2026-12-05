@@ -16,9 +16,7 @@ Keeping `{spec-index}` unique:
 - Before creating a new Specification, atomically increment `spec-index` and keep the allocated index in memory for the entire Ideation session.
 - If `counter.json` is missing or inconsistent with the Specification files, recover it by setting `spec-index` to one greater than the highest Specification index found on disk. Do not reuse a Specification index after its allocation has been recorded.
 
----
-
-## Feature naming and reference
+## Feature naming
 
 Feature documents are located in `docs/spec`.
 
@@ -30,8 +28,6 @@ Feature doc names follow the pattern `feat-{spec-index}-{feature-sequence}.md` w
 
 The term `{feature-index}` refers to `{spec-index}-{feature-sequence}` and represents the UNIQUE Feature identifier, also known as the Feature reference.
 
----
-
 ## Planner structure and location
 
 The planner document has the following JSON structure:
@@ -41,24 +37,28 @@ The planner document has the following JSON structure:
    "unplanned": [
       {
          "feature": "{feature-reference}",
+         "title": "{feature-title}",
          "timestamp": "{ISO-8601 timestamp}"
       }
    ],
    "scheduled": [
       {
          "feature": "{feature-reference}",
+         "title": "{feature-title}",
          "timestamp": "{ISO-8601 timestamp}"
       }
    ],
    "implementing": [
       {
          "feature": "{feature-reference}",
+         "title": "{feature-title}",
          "timestamp": "{ISO-8601 timestamp}"
       }
    ],
    "completed": [
       {
          "feature": "{feature-reference}",
+         "title": "{feature-title}",
          "timestamp": "{ISO-8601 timestamp}",
          "status": "{implemented | deleted | replaced}"
       }

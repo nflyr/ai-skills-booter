@@ -39,7 +39,7 @@ When the user agrees with a set of Features, create or update the Specification 
 Ideation may require agent to be aware of:
 
 - Established architecture patterns in `architecture.md`.
-- Existing code base, located below `./src/`.
+- Specific project-related decisions live in `docs/adr/`.
 
 Ideation ends only when:
 
@@ -58,6 +58,15 @@ Plan ends when the user confirms the requested planning changes or cancels the s
 
 ## Implement
 
-The agent reads the requested planned Feature and implements it using `architecture.md` and other tools required by the project.
+Implementation requires agents to be aware of:
 
-Implementation ends with success or failure. Report the result explicitly and do not continue with another Feature or change mode in the same session.
+- Established architecture patterns in `architecture.md`.
+- Specific project-related decisions live in `docs/adr/`.
+- The requested Feature and its Specification context.
+
+The agent may inquire the user about specific details missing or ambiguous in the user prompt.
+The agent ideates the Feature, reports the results to the user, and asks the user to agree with the implementation. The user may request modifications thay require correction to the implementation, as long as the scope of the Feature is kept. Cycle until the user accepts the implementation or ask for a rollback.
+
+Implementation ends with success or failure. The agent creates a handover document for the Feature, using `write-handover.md`.
+
+Do not continue with another Feature or change mode in the same session.

@@ -17,7 +17,7 @@ Each Feature MUST always be in one of the planner groups:
 
 - `completed`: Features that have already been implemented, deleted or replaced.
 
-Each Feature is referenced in the planner using its Feature identifier, described in the `## Feature naming and reference` section of `reference.md`.
+Each Feature is referenced in the planner using its Feature identifier, described in the `## Feature naming` section of `reference.md`.
 
 For each Feature identifier moved into a group, record the timestamp when it entered that group.
 

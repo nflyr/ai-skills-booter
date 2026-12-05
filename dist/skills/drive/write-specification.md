@@ -34,10 +34,10 @@ Each Specification has a unique index, as described in the `## Specification nam
 
 {place: Bullet list of features resulting from the Specification}
 
-- **`{feature-index}`**: {Feature title}
+- **`{feature-index}`**: {feature-title}
 - ...
 
-**== EOD ==** _(always include this End-of-document personal mark)_
+<- _(always include this End-of-document personal mark)_
 ```
 
 ## Feature
@@ -62,18 +62,18 @@ Execution rules:
 
 - The Feature text MUST follow the template defined in the `### Feature template` section below.
 
-- Both the Feature identifier and the filename MUST follow the instructions described in the `## Feature naming and reference` section of `reference.md`.
+- Both the Feature identifier and the filename MUST follow the instructions described in the `## Feature naming` section of `reference.md`.
 
 - For performance reasons, the insertion of the Feature identifier to the Planner is deferred until the end, when it can be added in bulk, after writing the whole Specification and Features.
 
 ### Feature template
 
 ```markdown
-## {place: `{spec-index}-{feature-sequence}`} - {place: Feature title}
+# {place: {spec-index}-{feature-sequence}} - {place: feature-title}
 
 {place: description of feature specification}
 
-### Tasks
+## Tasks
 
 **1 - {place: task title}**
 
@@ -81,7 +81,7 @@ Execution rules:
 
 **..._(next task)_...**
 
-**== EOD ==** _(always include this End-of-document personal mark)_
+<- _(always include this End-of-document personal mark)_
 ```
 
 ## Updates and Deletions
