@@ -64,11 +64,13 @@ Implementation requires agents to be aware of:
 - Specific project-related decisions live in `docs/adr/`.
 - The requested Feature and its Specification context.
 
+If the user invokes the skill in this mode without any other text (eg. `/drive implement`), the agent must find the first feature in the `scheduled` array of the planner, and start the implementation. If there is no feature in this state, warn the user and terminate.
+
 The agent may inquire the user about specific details missing or ambiguous in the user prompt.
 The agent ideates the Feature, reports the results to the user, and asks the user to agree with the implementation. The user may request modifications thay require correction to the implementation, as long as the scope of the Feature is kept. Cycle until the user accepts the implementation or ask for a rollback.
 
 Implementation ends with success or failure. The agent creates a handover document for the Feature, using `write-handover.md`.
 
-Do not continue with another Feature or change mode in the same session.
+If the used asks to commit, use the commit message "{feature-index}/{feature-title}".
 
-If the user invokes the skill in this mode without any other text (eg. `/drive implement`), the agent must find the first feature in the `scheduled` array of the planner, and start the implementation. If there is no feature in this state, warn the user and terminate.
+Do not continue with another Feature or change mode in the same session.
