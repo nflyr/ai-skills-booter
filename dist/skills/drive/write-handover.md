@@ -14,4 +14,6 @@ This document requires pior knowledge about the section `## Feature naming` from
    # Entrega
 
    Funcionalidade executada. Para utilizar os resultados, consultar o [handover de {feature-index}](./feat-{feature-index}-handover.md).
+
+   **END** _(End-of-document personal mark)_
    ```
