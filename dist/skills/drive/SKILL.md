@@ -70,3 +70,5 @@ The agent ideates the Feature, reports the results to the user, and asks the use
 Implementation ends with success or failure. The agent creates a handover document for the Feature, using `write-handover.md`.
 
 Do not continue with another Feature or change mode in the same session.
+
+If the user invokes the skill in this mode without any other text (eg. `/drive implement`), the agent must find the first feature in the `scheduled` array of the planner, and start the implementation. If there is no feature in this state, warn the user and terminate.
